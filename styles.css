@@ -1,0 +1,151 @@
+:root {
+  color-scheme: light;
+  --bg: #f4f7fb;
+  --panel: #ffffff;
+  --text: #18212f;
+  --muted: #5a6778;
+  --primary: #1e63d9;
+  --danger: #be2f2f;
+  --ok: #177f48;
+  --border: #d8e0ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.app-header,
+footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+
+.app-header h1 {
+  margin-bottom: 0.35rem;
+}
+
+.disclaimer {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.layout {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.25rem 1.25rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.id-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.85rem;
+  background: #f8fbff;
+  line-height: 1.45;
+  margin-bottom: 1rem;
+}
+
+.id-card .row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.id-card .flag {
+  margin-top: 0.7rem;
+  font-weight: 600;
+  color: #8b5f00;
+}
+
+fieldset {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 0.85rem;
+  padding: 0.6rem 0.75rem;
+}
+
+legend {
+  color: var(--muted);
+  font-weight: 600;
+  padding: 0 0.25rem;
+}
+
+label {
+  display: block;
+  margin: 0.38rem 0;
+}
+
+.btn {
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.6rem 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn.secondary {
+  background: #3f4f66;
+}
+
+.controls-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.truth,
+.result {
+  margin-top: 0.8rem;
+  border-radius: 8px;
+  padding: 0.75rem;
+}
+
+.truth {
+  background: #fff7e8;
+  border: 1px solid #f4d59a;
+}
+
+.result.ok {
+  background: #e9f9f0;
+  border: 1px solid #b8e7ca;
+}
+
+.result.warn {
+  background: #fff4f4;
+  border: 1px solid #f0c1c1;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  color: var(--muted);
+}
